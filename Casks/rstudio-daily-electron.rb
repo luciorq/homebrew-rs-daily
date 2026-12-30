@@ -1,8 +1,8 @@
 cask "rstudio-daily-electron" do
-  version "2026.11.0-daily+140"
-  sha256 "1f353d91bf1b91bb2c129b16bbe0c6093cd9a77ef8b79cbf111fa1fb2993c295"
+  version "2027.01.0-daily+138"
+  sha256 "97ac1da40a27bb6fcf7e092698607d763f47791bdd7bbe0df63babc41999cd3a"
 
-  url "https://dl.dailies.rstudio.com/electron/macos/RStudio-2026.11.0-daily-140.dmg"
+  url "https://dl.dailies.rstudio.com/electron/macos/RStudio-2027.01.0-daily-138.dmg"
   name "RStudio"
   homepage "https://dailies.rstudio.com/rstudio/spotted-wakerobin/electron/macos/"
 
